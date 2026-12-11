@@ -1,0 +1,11 @@
+{
+  "name": "تفريدة",
+  "short_name": "تفريدة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f1",
+  "theme_color": "#0d6e50",
+  "icons": [{ "src": "./icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }]
+}
